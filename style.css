@@ -1,0 +1,131 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+body{
+background: linear-gradient(135deg, #2193b0, #6dd5ed);
+
+  min-height: 100vh;
+  font-family: arial sans-serif;
+}
+
+header{
+  color:white;
+  text-align: center;
+  padding: 20px;
+}
+
+.container{
+  background-color: white;
+  width: 90%;
+  max-width:400px;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+.balance{
+  background-color: #f2f2f2;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+.balance h2{
+color: #5a4fcf;
+}
+.add-transaction h3{
+  margin-top: 12px;
+  text-transform: capitalize;
+}
+#transaction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#transaction-form input,
+#transaction-form select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+#transaction-form input:focus,
+#transaction-form select:focus {
+  border-color: #667eea;
+}
+
+#transaction-form button {
+  background: #667eea;
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  padding: 10px;
+}
+
+#transaction-form button:hover {
+  background: #5a4fcf;
+}
+
+#transaction-form 
+#transaction-form
+#transaction-form{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+
+#transaction{
+  background: #667eea;
+  color:white;
+  border: none;
+
+
+} 
+
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  color: #fff;
+}
+
+
+
+@media (max-width: 500px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  header p {
+    font-size: 0.85rem;
+  }
+
+  .container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  #transaction-form input,
+  #transaction-form select,
+  #transaction-form button {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+
+  .balance h2 {
+    font-size: 1.2rem;
+  }
+
+  .transaction-list h3 {
+    font-size: 1rem;
+  }
+}
+
+
+

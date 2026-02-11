@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Expense Tracker</h1>
+        <p>Trac your income $Expense easily</p>
+    </header>
+
+    <div class="container">
+        <div class="balance">
+            <h2>Balance: $0</h2>
+            <p>Total income: $0| Total Expense: $0</p>
+        </div>
+
+        <form id="transaction-form">
+            <input type="text" id="description" placeholder="Enter description" required>
+            <input type="number" id="amount" placeholder="Enter amount" required>
+
+            <select id="type" required>
+                <option value="">Select Type</option>
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+
+         <button type="submit">Add transaction</button>
+</form>
+
+            <div class="transaction-list">
+                <h3>transaction</h3>
+                <ul class="transaction"></ul>
+            </div>
+    </div>
+
+    <footer>
+        <p>&copy;2026 Smart Expense Track. All right reserved.</p>
+    </footer>
+
+    <script src="/script.js"></script>
+</body>
+</html> 
+
